@@ -1,0 +1,16 @@
+# Ignore Python cache files
+__pycache__/
+*.py[cod]
+
+# Environment and credentials
+.env
+*.pem
+.aws/
+
+# Jupyter and VSCode files (if used)
+.ipynb_checkpoints/
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
